@@ -1,0 +1,20 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: problems
+  title: Problems
+  tags:
+    - cmdb
+    - dail-team
+  annotations:
+    backstage.io/kubernetes-label-selector: 'false'
+    github.com/project-slug: Bunnings-Engineering/problems
+  namespace: bunnings-engineering
+  description: >-
+    Shared API problem definition and web page
+spec:
+  owner:
+    - group:default/dail-integration-platforms-iop
+    - group:default/dail-integration-platforms
+  type: resource
+  lifecycle: production
